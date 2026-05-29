@@ -1,0 +1,22 @@
+# Environment configs (contain sensitive credentials)
+application-dev.yml
+application-test.yml
+application-prod.yml
+
+# Build output
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+
+# Logs
+*.log
