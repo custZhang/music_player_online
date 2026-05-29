@@ -1,7 +1,7 @@
 # Environment configs (contain sensitive credentials)
-application-dev.yml
-application-test.yml
-application-prod.yml
+#application-dev.yml
+#application-test.yml
+#application-prod.yml
 
 # Build output
 target/
